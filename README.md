@@ -42,6 +42,6 @@ Welcome to my GitHub Profile!
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=2805priyasharma-oss&layout=compact&theme=tokyonight" />
-</p>🌟 Thank You for Visiting My Profile!
+</p>
 
-## Thank You for Visiting My Profile!
+## 🌟Thank You for Visiting My Profile!
