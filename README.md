@@ -1,13 +1,13 @@
 # Hi, I'm Priya Sharma 👋
 
-### Aspiring Python Developer
+### Aspiring Python full satck Developer with ai
 
 Welcome to my GitHub Profile!
 
 ## About Me
 - 🌱 Currently learning Python.
 - 💻 Interested in Software Development.
-- 📚 Learning HTML, CSS and Python.
+- 📚 Learning HTML, CSS, java, Django, flask, React.js, Python, Gen ai.
 - 🚀 Building projects and improving my coding skills.
 
 ## Technical Skills
